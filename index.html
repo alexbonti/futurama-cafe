@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Futurama Café — Good News, Everyone!</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Boogaloo&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="nav" id="nav">
+    <a href="#" class="nav-logo">🚀 Futurama Café</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">☰</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#menu">Menu</a></li>
+      <li><a href="#book">Book a Table</a></li>
+      <li><a href="#stories">Stories</a></li>
+      <li><a href="#find-us">Find Us</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <canvas id="starfield"></canvas>
+    <div class="hero-content">
+      <div class="speech-bubble">Good News, Everyone!</div>
+      <h1 class="hero-title">
+        <span class="title-line1">FUTURAMA</span>
+        <span class="title-line2">CAFÉ</span>
+      </h1>
+      <p class="hero-sub">The 31st century's finest dining experience — available now in the 21st century. Probably.</p>
+      <div class="hero-ctas">
+        <a href="#book" class="btn btn-primary">Book a Table</a>
+        <a href="#menu" class="btn btn-secondary">View Menu</a>
+      </div>
+    </div>
+    <div class="hero-planet"></div>
+    <div class="hero-robot">🤖</div>
+  </section>
+
+  <!-- MENU -->
+  <section class="section" id="menu">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">The Menu</h2>
+        <p class="section-sub">Fuel up like a Planet Express crew member</p>
+      </div>
+
+      <div class="menu-tabs">
+        <button class="tab-btn active" data-tab="drinks">Drinks</button>
+        <button class="tab-btn" data-tab="food">Food</button>
+        <button class="tab-btn" data-tab="specials">Specials</button>
+      </div>
+
+      <div class="menu-grid" id="drinks" data-tab-content>
+        <div class="menu-card">
+          <div class="menu-emoji">🟢</div>
+          <h3>Slurm Supreme</h3>
+          <p>The most addictive smoothie you'll ever taste. Ingredients classified by Slurm Corp™.</p>
+          <span class="menu-price">£5.50</span>
+        </div>
+        <div class="menu-card">
+          <div class="menu-emoji">☕</div>
+          <h3>Planet Express Espresso</h3>
+          <p>Double shot, dark roast. Fuels even the most reluctant delivery crew.</p>
+          <span class="menu-price">£3.20</span>
+        </div>
+        <div class="menu-card">
+          <div class="menu-emoji">🌀</div>
+          <h3>Hypnotoad Latte</h3>
+          <p>ALL GLORY TO THE HYPNOTOAD. Oat milk, caramel swirl, one unforgettable sip.</p>
+          <span class="menu-price">£4.80</span>
+        </div>
+        <div class="menu-card">
+          <div class="menu-emoji">🍺</div>
+          <h3>Bender's Ol' 40%</h3>
+          <p>Non-alcoholic craft ginger beer. Bender wouldn't approve, but here we are.</p>
+          <span class="menu-price">£4.00</span>
+        </div>
+        <div class="menu-card">
+          <div class="menu-emoji">❄️</div>
+          <h3>Cryo-Freeze Frappe</h3>
+          <p>Wake up 1000 years later feeling refreshed. Iced matcha, mint, oat milk.</p>
+          <span class="menu-price">£5.00</span>
+        </div>
+        <div class="menu-card">
+          <div class="menu-emoji">🧡</div>
+          <h3>Fry's Orange Dream</h3>
+          <p>Mango, passion fruit &amp; orange. Tastes exactly like a 20th century childhood.</p>
+          <span class="menu-price">£4.50</span>
+        </div>
+      </div>
+
+      <div class="menu-grid hidden" id="food" data-tab-content>
+        <div class="menu-card">
+          <div class="menu-emoji">🍕</div>
+          <h3>Panucci's Pizza Slice</h3>
+          <p>Sourdough base, fresh basil, mozzarella. Just like the place on the corner.</p>
+          <span class="menu-price">£6.50</span>
+        </div>
+        <div class="menu-card">
+          <div class="menu-emoji">🥞</div>
+          <h3>Leela's Stack</h3>
+          <p>Fluffy buttermilk pancakes with blueberry compote. One eye, infinite flavour.</p>
+          <span class="menu-price">£8.00</span>
+        </div>
+        <div class="menu-card">
+          <div class="menu-emoji">🥗</div>
+          <h3>Kif's Bowl</h3>
+          <p>Roasted veg, halloumi, tahini dressing. Sigh... it's actually really good.</p>
+          <span class="menu-price">£9.50</span>
+        </div>
+        <div class="menu-card">
+          <div class="menu-emoji">🌮</div>
+          <h3>Omicronion Tacos</h3>
+          <p>Three soft tacos, spiced jackfruit, pickled slaw. Prepare to be conquered by flavour.</p>
+          <span class="menu-price">£10.00</span>
+        </div>
+        <div class="menu-card">
+          <div class="menu-emoji">🍰</div>
+          <h3>Mom's Evil Cake</h3>
+          <p>Chocolate fudge layer cake. Sweeter than Mom's public persona.</p>
+          <span class="menu-price">£5.50</span>
+        </div>
+        <div class="menu-card">
+          <div class="menu-emoji">🥐</div>
+          <h3>Zoidberg's Leftovers</h3>
+          <p>Chef's daily selection from whatever's freshest. Why not? WHY NOT?!</p>
+          <span class="menu-price">£4.00</span>
+        </div>
+      </div>
+
+      <div class="menu-grid hidden" id="specials" data-tab-content>
+        <div class="menu-card featured">
+          <div class="menu-badge">⭐ Weekly Special</div>
+          <div class="menu-emoji">🚀</div>
+          <h3>The Full Delivery</h3>
+          <p>Pancakes + espresso + fresh OJ. Everything a crew member needs before launch.</p>
+          <span class="menu-price">£12.00</span>
+        </div>
+        <div class="menu-card featured">
+          <div class="menu-badge">🔥 Hot Right Now</div>
+          <div class="menu-emoji">🤖</div>
+          <h3>Bender's BBQ Brunch</h3>
+          <p>Full cooked brunch, smoked to metallic perfection. Bite my shiny metal plate.</p>
+          <span class="menu-price">£14.50</span>
+        </div>
+        <div class="menu-card featured">
+          <div class="menu-badge">🌱 Vegan</div>
+          <div class="menu-emoji">🌿</div>
+          <h3>New New York Bowl</h3>
+          <p>Avocado toast, hemp granola, oat latte. The future is plant-based, apparently.</p>
+          <span class="menu-price">£11.00</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BOOKING -->
+  <section class="section section-dark" id="book">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Book a Table</h2>
+        <p class="section-sub">Reserve your spot before we accidentally deliver you to the wrong century</p>
+      </div>
+      <div class="booking-wrapper">
+        <form name="booking" method="POST" data-netlify="true" class="booking-form" id="bookingForm">
+          <input type="hidden" name="form-name" value="booking">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" placeholder="Philip J. Fry" required>
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="fry@planetexpress.com" required>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="date">Date</label>
+              <input type="date" id="date" name="date" required>
+            </div>
+            <div class="form-group">
+              <label for="time">Time</label>
+              <select id="time" name="time" required>
+                <option value="">Select a time</option>
+                <option>08:00 – Breakfast</option>
+                <option>10:00 – Late Breakfast</option>
+                <option>12:00 – Lunch</option>
+                <option>14:00 – Afternoon</option>
+                <option>18:00 – Dinner</option>
+                <option>20:00 – Late Dinner</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="guests">Number of Guests</label>
+              <select id="guests" name="guests" required>
+                <option value="">How many?</option>
+                <option>1 – Solo delivery</option>
+                <option>2 – It's a date</option>
+                <option>3 – The crew's here</option>
+                <option>4 – Small party</option>
+                <option>5-6 – Big crew</option>
+                <option>7+ – Full Planet Express</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message">Special Requests</label>
+              <input type="text" id="message" name="message" placeholder="Allergies, celebrations, Bender's special diet...">
+            </div>
+          </div>
+          <button type="submit" class="btn btn-primary btn-full">Confirm Reservation 🚀</button>
+        </form>
+        <div class="booking-success hidden" id="bookingSuccess">
+          <div class="success-icon">🎉</div>
+          <h3>Booking Received!</h3>
+          <p>Great news, everyone! We'll confirm your table shortly. Don't forget your delivery package.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- STORIES -->
+  <section class="section" id="stories">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Stories from the 31st Century</h2>
+        <p class="section-sub">Lore, legends, and loose continuity from the Futurama universe</p>
+      </div>
+      <div class="stories-grid">
+        <article class="story-card story-large">
+          <div class="story-tag">Origin Story</div>
+          <h3>The Night Philip J. Fry Fell Into the Future</h3>
+          <p>It was New Year's Eve, 1999. A young delivery boy named Fry, working at Panucci's Pizza, slipped into a cryogenic tube and woke up exactly 1,000 years later in New New York. Confused, broke, but inexplicably cheerful — he somehow saved the universe about seven times over. We named our café in his honour. And because we love pizza.</p>
+          <a href="#" class="story-link">Read more →</a>
+        </article>
+        <article class="story-card">
+          <div class="story-tag">Characters</div>
+          <h3>Bender: The Robot Who Refused to Be Good</h3>
+          <p>Constructed by Mom's Friendly Robot Company, Bender Bending Rodríguez ran on 40% alcohol, 60% attitude. His dreams of becoming a chef were always derailed by theft, gambling, and the occasional stint as a villain. We honour him with our most chaotic brunch plate.</p>
+          <a href="#" class="story-link">Read more →</a>
+        </article>
+        <article class="story-card">
+          <div class="story-tag">Universe</div>
+          <h3>New New York: A City Built on a City</h3>
+          <p>After the Robot Wars, human civilisation simply built on top of Old New York. The pizza's still good. The mutants live underground. Nobody questions this. It's the kind of world where a one-eyed alien can be a starship captain and a lobster-doctor has no medical qualifications whatsoever.</p>
+          <a href="#" class="story-link">Read more →</a>
+        </article>
+        <article class="story-card">
+          <div class="story-tag">Episode Spotlight</div>
+          <h3>Jurassic Bark — The Episode That Broke Everyone</h3>
+          <p>Season 4, Episode 7. Fry discovers a fossilised dog at a museum exhibit — his dog, Seymour. What follows is widely regarded as one of the most emotionally devastating episodes of any animated show ever made. We have tissues at the counter. Just in case.</p>
+          <a href="#" class="story-link">Read more →</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FIND US -->
+  <section class="section section-dark" id="find-us">
+    <div class="container">
+      <div class="section-header">
+        <h2 class="section-title">Find Us</h2>
+        <p class="section-sub">We're in this century. Probably your city.</p>
+      </div>
+      <div class="find-grid">
+        <div class="find-card">
+          <div class="find-icon">📍</div>
+          <h3>Address</h3>
+          <p>31 Planet Express Lane<br>New New York District<br>Earth, Sol System</p>
+        </div>
+        <div class="find-card">
+          <div class="find-icon">🕐</div>
+          <h3>Opening Hours</h3>
+          <p>Mon–Fri: 08:00 – 22:00<br>Sat–Sun: 09:00 – 23:00<br>Xmas Eve: 10:00 – 18:00</p>
+        </div>
+        <div class="find-card">
+          <div class="find-icon">📡</div>
+          <h3>Contact</h3>
+          <p>hello@futuramacafe.com<br>+44 (0) 31 31 31 31<br>@futuramacafe</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-logo">🚀 Futurama Café</div>
+      <p class="footer-tagline">Good News, Everyone — We're Open Until the Heat Death of the Universe.</p>
+      <div class="footer-links">
+        <a href="#menu">Menu</a>
+        <a href="#book">Book</a>
+        <a href="#stories">Stories</a>
+        <a href="#find-us">Find Us</a>
+      </div>
+      <p class="footer-copy">© 3000 Futurama Café. No robots were harmed in the making of this website. Probably.</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
